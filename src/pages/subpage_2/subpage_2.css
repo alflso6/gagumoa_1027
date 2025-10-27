@@ -1,0 +1,595 @@
+/* subpage_2.css의 전체 내용 */
+/* ⭐ 메인 컨테이너 스타일: 최대 너비 설정 및 중앙 정렬, 기본 패딩/배경 제거 */
+.subpage2-container {
+    max-width: 1160px; /* 메인 컨테이너 최대 너비 고정 */
+    margin: -150px auto; /* 상단 마진을 음수로 설정하고 중앙 정렬 */
+    padding: 0; /* 패딩 제거 */
+    font-family: sans-serif; /* 기본 폰트 설정 */
+    background-color: #fff;
+}
+
+
+/* ========== SubPage1에서 복사한 제목 및 검색창 스타일 추가 ========== */
+
+/* ⭐ 페이지 제목 스타일 */
+.page-title {
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ⭐ 페이지 제목 링크 스타일 */
+.page-title a {
+    text-decoration: none;
+    color: #222;
+}
+
+/* ⭐ 검색 바 컨테이너 스타일: 너비 고정 및 중앙 정렬 */
+.search-bar {
+    /* 600px max-width를 픽셀로 변환 */
+    width: 600px;
+    max-width: 600px; 
+    margin: 10px auto 40px; /* 중앙 정렬 및 상하 마진 설정 */
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* ⭐ 검색 입력 필드 스타일: 너비 고정 및 둥근 모서리, 패딩 설정 */
+.search-bar input {
+    /* 100%를 픽셀로 변환 (600px) */
+    width: 600px; 
+    padding: 14px 48px 14px 18px; /* 오른쪽 아이콘 공간 확보 */
+    font-size: 16px;
+    border-radius: 40px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ⭐ 검색 아이콘 버튼 스타일: 입력 필드 우측에 위치 */
+.search-icon-button {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #666;
+}
+/* ========================================================== */
+
+/* ⭐ 검색창과 제품 정보 사이의 구분선 스타일: 굵은 가로선 */
+.search-to-product-divider {
+    border: none;
+    border-top: 3px solid #ddd; 
+    margin-top: 0px;
+    margin-bottom: 35px;
+    /* 100%를 픽셀로 변환 (1160px) */
+    width: 1160px; 
+}
+
+/* ⭐ 상단 섹션 레이아웃: 이미지와 정보 컨테이너를 Flex로 배치 */
+.top-section {
+    display: flex;
+    gap: 100px; /* 이미지와 정보 사이 간격 */
+    padding-bottom: 300px; /* 탭과의 겹침 방지를 위한 하단 패딩 */
+    border-bottom: 1px solid #eee;
+}
+
+/* ⭐ 이미지 갤러리 컨테이너 스타일: 너비 고정 및 수직 정렬 */
+.image-gallery-container {
+    /* flex: 1; 을 픽셀로 변환 (1160 - 100) / 2 = 530px */
+    width: 530px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ⭐ 메인 상품 이미지 스타일: 너비 고정 및 둥근 모서리 */
+.main-product-image {
+    /* 100%를 픽셀로 변환 (530px) */
+    width: 530px; 
+    max-width: 480px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ⭐ 상품 정보 컨테이너 스타일: 너비 고정 */
+.product-info-container {
+    /* flex: 1; 을 픽셀로 변환 (530px) */
+    width: 530px; 
+}
+
+/* ⭐ 상품 이름 (h1) 스타일 */
+.product-info-container h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ⭐ 가격 표시 스타일 */
+.pricing-section .price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #c00; /* 빨간색 가격 */
+    margin-top: 10px;
+}
+
+/* ⭐ 최저가 태그 스타일 */
+.lowest-price-tag {
+    font-size: 14px;
+    font-weight: normal;
+    color: #999;
+    margin-left: 8px;
+}
+
+/* ⭐ 평점/스펙/쇼핑몰 정보 섹션 마진 및 줄 간격 */
+.rating-section,
+.spec-info,
+.shop-info {
+    margin-top: 20px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* ⭐ 구매/장바구니 버튼 그룹 Flex 설정 */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+/* ⭐ 구매 및 장바구니 버튼 공통 스타일 */
+.buy-button, .cart-button {
+    /* flex: 1; 을 픽셀로 변환 ( (530px - 10px)/2 = 260px ) */
+    width: 260px; 
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ⭐ 구매 버튼 (파란색) 호버 스타일 */
+.buy-button:hover {
+    background-color: #357ab8;
+}
+
+/* ⭐ 장바구니 버튼 (회색) 스타일 및 트랜지션 */
+.cart-button {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ddd;
+    transition: background-color 0.2s;
+}
+
+/* ⭐ 장바구니 버튼 호버 스타일 */
+.cart-button:hover {
+    background-color: #e0e0e0;
+}
+
+/* 탭 메뉴 영역 */
+
+/* ⭐ 상품 탭 컨테이너 스타일: 상단 섹션과 겹치도록 마진 설정, 너비 고정 */
+.product-tabs-container {
+    margin-top: -170px;
+    /* 1160px로 고정 */
+    width: 1160px; 
+    overflow: hidden; 
+}
+
+/* ⭐ 탭 버튼 그룹 스타일: 하단 경계선 설정 */
+.tab-buttons {
+    display: flex;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+}
+
+/* ⭐ 탭 버튼 기본 스타일 */
+.tab-buttons button {
+    background: none;
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #555;
+    position: relative;
+}
+
+/* ⭐ 활성 탭 버튼 텍스트 색상 */
+.tab-buttons button.active {
+    color: #4a90e2;
+}
+
+/* ⭐ 활성 탭 버튼 하단에 파란색 하이라이트 표시 */
+.tab-buttons button.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #4a90e2;
+}
+
+/* ⭐ 탭 콘텐츠 래퍼 스타일: 너비 고정 */
+.tab-content-wrapper {
+    /* 1160px로 고정 */
+    width: 1160px; 
+    min-width: 100%; 
+    display: block; 
+}
+
+
+/* ⭐ 탭 콘텐츠 공통 스타일: 내부 패딩, 줄 간격, 텍스트 색상 */
+.tab-content {
+    /* 공통 패딩: 이 클래스가 탭 콘텐츠의 유일한 패딩을 제공합니다. */
+    padding: 20px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* ⭐ 뒤로가기 링크 스타일 */
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+/* ⭐ 뒤로가기 링크 호버 스타일 */
+.back-link:hover {
+    color: #4a90e2;
+}
+
+/* 리뷰 섹션 스타일 */
+
+/* ⭐ 리뷰 섹션 컨테이너 스타일: 너비 고정 및 박스 모델 설정 */
+.review-section {
+    /* ⭐⭐ 수정: 100% 대신 내부 콘텐츠 넓이 1120px로 강제 고정 (1160 - 40) ⭐⭐ */
+    width: 1120px; 
+    box-sizing: border-box;
+    min-width: 100%;
+    overflow: hidden; 
+    display: block; 
+    margin: 0; 
+}
+
+/* ⭐ 리뷰 정렬 버튼 컨테이너 스타일 */
+.review-sort-buttons {
+    display: flex;
+    justify-content: flex-end; /* 오른쪽 정렬 */
+    margin: 0 0 20px 0;
+    gap: 10px;
+    /* .review-section에 padding이 없으므로, 버튼도 내용과 같은 정렬을 위해 왼쪽에서 20px만큼 패딩을 줍니다. */
+    padding: 0 20px; 
+}
+
+/* ⭐ 리뷰 정렬 버튼 기본 스타일 */
+.review-sort-buttons button {
+    background: none;
+    border: 1px solid #ccc;
+    color: #555;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.2s;
+    white-space: nowrap;
+}
+
+/* ⭐ 리뷰 정렬 버튼 호버 스타일 */
+.review-sort-buttons button:hover {
+    background-color: #f0f0f0;
+}
+
+/* ⭐ 활성 리뷰 정렬 버튼 스타일 */
+.review-sort-buttons button.active {
+    background-color: #4a90e2;
+    color: white;
+    border-color: #4a90e2;
+    font-weight: bold;
+}
+
+/* ⭐ 리뷰 섹션 제목 (h3) 스타일 */
+.review-section h3 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ⭐ 리뷰 필터 바 (제거되었으나 스타일은 남아있음) */
+.review-filter-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* ⭐ 리뷰 필터 플레이스홀더 (커서 설정) */
+.review-filter-placeholder span {
+    cursor: pointer;
+}
+
+/* ⭐ 리뷰 카드 스타일: 하단 구분선 및 너비 고정 */
+.review-card {
+    border-bottom: 1px solid #eee;
+    padding: 20px 0;
+    /* 100%를 픽셀로 변환 (1120px) */
+    width: 1120px; 
+    margin: 0; 
+    box-sizing: border-box; 
+}
+
+/* ⭐ 리뷰가 없을 때 표시되는 p 태그 스타일 */
+.review-section > p {
+    margin: 0;
+    /* 100%를 픽셀로 변환 (1120px) */
+    width: 1120px; 
+    box-sizing: border-box;
+}
+
+/* ⭐ 리뷰 헤더 (평점/날짜) Flex 설정 */
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* ⭐ 별점 시각화 컨테이너 스타일 */
+.review-rating .stars {
+    display: inline-block;
+    font-size: 16px;
+    margin-right: 0;
+}
+
+/* ⭐⭐ [수정] 채워진 별과 빈 별 문자 간격 조정 ⭐⭐ */
+.review-rating .stars .filled-stars,
+.review-rating .stars .empty-stars {
+    letter-spacing: -1px; 
+}
+
+/* ⭐ 채워진 별 색상 (노란색) */
+.review-rating .filled-stars {
+    color: #fdd835;
+}
+
+/* ⭐ 빈 별 색상 (회색) */
+.review-rating .empty-stars {
+    color: #ccc;
+}
+/* ------------------------------------- */
+
+/* ⭐ 평점 텍스트 스타일 */
+.review-rating .rating-text {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ⭐ 리뷰 작성 날짜 스타일 */
+.review-date {
+    font-size: 13px;
+    color: #888;
+}
+
+/* ⭐ 리뷰 제목 스타일 */
+.review-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+}
+
+/* ⭐ 리뷰 본문 스타일: 마진 제거 및 줄 바꿈 설정 */
+.review-comment {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.5;
+    margin: 0;
+    overflow-wrap: break-word; 
+    word-break: break-word; 
+}
+
+/* ⭐ 리뷰 메타 정보 (작성자) 스타일 */
+.review-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* ⭐ 작성자 이름 스타일 */
+.reviewer-author {
+    color: #333;
+    font-weight: bold;
+}
+
+/* 가격 비교 섹션 스타일 */
+
+/* ⭐ 가격 비교 섹션 컨테이너 스타일 */
+.price-comparison-section {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+/* ⭐ 가격 비교 섹션 제목 (h4) 스타일 */
+.price-comparison-section h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* ⭐ 가격 비교 목록 테두리 및 둥근 모서리 */
+.comparison-list {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* ⭐ 개별 쇼핑몰 항목 (list-item) 스타일 */
+.comparison-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ⭐ 마지막 항목의 하단 테두리 제거 */
+.comparison-item:last-child {
+    border-bottom: none;
+}
+
+/* ⭐ 최저가 항목 하이라이트 스타일 */
+.comparison-item.lowest-price {
+    background-color: #f6faff;
+    font-weight: bold;
+}
+
+/* ⭐ 쇼핑몰 이름 열 너비 고정 */
+.shop-name {
+    /* flex: 2; 을 픽셀로 변환 (176px) */
+    width: 176px;
+    font-weight: 500;
+}
+
+/* ⭐ 가격 열 스타일 및 너비 고정 */
+.shop-price {
+    /* flex: 2; 을 픽셀로 변환 (176px) */
+    width: 176px;
+    color: #c00;
+    font-size: 15px;
+    text-align: right;
+}
+
+/* ⭐ 배송비 열 너비 고정 및 텍스트 중앙 정렬 (현재 미사용 가능성 있음) */
+.shop-delivery {
+    width: 100px;
+    text-align: center;
+    color: #007bff;
+}
+
+/* ⭐ 구매 링크 버튼 스타일 */
+.shop-link-button {
+    /* flex: 1; 을 픽셀로 변환 (88px) */
+    width: 88px;
+    background-color: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 10px;
+    transition: background-color 0.2s;
+}
+
+/* ⭐ 구매 링크 버튼 호버 스타일 */
+.shop-link-button:hover {
+    background-color: #357ab8;
+    
+}
+
+/* 상품 상세 정보 HTML 렌더링을 위한 스타일 */
+
+/* ⭐ 상세 정보 내 이미지 최대 너비 및 중앙 정렬 */
+.product-detail-html img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+/* ⭐ 상세 정보 HTML 컨테이너 스타일: 너비 고정 및 텍스트 기본 설정 */
+.product-detail-html {
+    /* ⭐⭐ 수정: 100% 대신 내부 콘텐츠 넓이 1120px로 강제 고정 ⭐⭐ */
+    width: 1120px; 
+    box-sizing: border-box; 
+    min-width: 100%;
+    font-size: 14px; 
+    line-height: 1.6;
+    overflow: hidden; 
+    display: block; 
+    margin: 0; 
+}
+
+/* ⭐ 상세 정보 내 문단 마진 */
+.product-detail-html p {
+    margin: 10px 0;
+}
+
+/* ⭐ 상세 정보 내 테이블 요소 최대 너비 설정 */
+.product-detail-html table,
+.product-detail-html td,
+.product-detail-html th {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* 상품 스펙 정보 섹션 스타일 */
+
+/* ⭐ 상세 스펙 HTML 컨테이너 스타일: 너비 고정 및 텍스트 기본 설정 */
+.product-specs-html {
+    /* ⭐⭐ 수정: 100% 대신 내부 콘텐츠 넓이 1120px로 강제 고정 ⭐⭐ */
+    width: 1120px; 
+    box-sizing: border-box;
+    min-width: 100%;
+    font-size: 14px; 
+    line-height: 1.6;
+    overflow: hidden; 
+    display: block; 
+    margin: 0; 
+}
+
+/* ⭐ 상세 스펙 내 prod_spec 클래스 너비 설정 */
+.product-specs-html .prod_spec {
+    width: 100%;
+}
+
+/* ⭐ 스펙 테이블 기본 스타일: 너비 고정, 테두리 병합 */
+.product-specs-html .spec_tbl {
+    /* 100%를 픽셀로 변환 (1120px) */
+    width: 1120px; 
+    max-width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+/* ⭐ 스펙 테이블 셀 (th, td) 공통 스타일 */
+.product-specs-html .spec_tbl th,
+.product-specs-html .spec_tbl td {
+    padding: 10px;
+    border: 1px solid #eee;
+    text-align: left;
+    max-width: 100%;
+    word-break: break-word; /* 긴 단어 줄 바꿈 */
+}
+
+/* ⭐ 스펙 테이블 헤더 (th) 스타일: 배경색 및 너비 설정 */
+.product-specs-html .spec_tbl th {
+    background-color: #f7f7f7;
+    font-weight: bold;
+    width: 15%; 
+}
+
+/* ⭐ 스펙 테이블 그룹 제목 (colspan="4"가 적용된 th) 스타일 */
+.product-specs-html .spec_tbl th[colspan="4"] {
+    background-color: #e9e9e9;
+    text-align: center;
+    font-size: 15px;
+    padding: 8px;
+}

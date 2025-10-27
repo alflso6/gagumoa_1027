@@ -1,0 +1,77 @@
+.menu-icon {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.menu-icon-inside {
+  cursor: pointer;
+  padding: 10px 0;
+  width: 30px;
+  margin-bottom: 10px;
+}
+
+.line {
+  width: 30px;
+  height: 3px;
+  background-color: #333;
+  margin: 4px 0;
+  transition: all 0.3s ease;
+}
+
+.rotate-top {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hide-middle {
+  opacity: 0;
+}
+
+.rotate-bottom {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.menu-list {
+  display: none;
+  opacity: 0;
+  width: 200px;
+  background-color: #f9f9f9;
+  border-right: 1px solid #ccc;
+  padding: 16px;
+  transition: opacity 0.3s ease-in-out;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.menu-list.show {
+  display: block;
+  opacity: 1;
+}
+
+.menu-nickname {
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #333;
+  font-size: 16px;
+}
+
+.menu-list li {
+  margin: 3px 0;
+  list-style: none;
+}
+
+.menu-list button {
+  background: none;
+  border: none;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 12px;
+}

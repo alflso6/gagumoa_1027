@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR&display=swap');
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background-color: #f2f4f8;
+  margin: 0;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center; 
+  align-items: flex-start; 
+  height: 100vh;
+  padding-top: 80px; 
+}
+
+
+.login-card {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+  width: 360px;
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #aaa;
+}
+
+input {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box; 
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+.login-btn {
+  width: 100%;
+  background-color: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #357ab8;
+}
+
+.signup-link {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-link span {
+  color: #4a90e2;
+  cursor: pointer;
+  font-weight: bold;
+}

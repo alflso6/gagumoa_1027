@@ -1,0 +1,54 @@
+  .hamburger-menu {
+    position: fixed; 
+    margin-left: auto; 
+    z-index: 1000; 
+  }
+  
+  .menu-icon {
+    position: fixed;
+    top: 25px; 
+    right: 25px; 
+    cursor: pointer; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 5px; 
+  }
+  
+  .menu-list {
+    position: fixed; 
+    top: 50px; 
+    right: 0; 
+    background-color: #b0aeeb; 
+    border: 1px solid #ffffff; 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+  }
+  
+  .menu-list li {
+    padding: 10px 15px; 
+  }
+  
+  .menu-list a {
+    text-decoration: none; 
+    color: #333; 
+  }
+  
+  .line {
+    width: 25px; 
+    height: 3px; 
+    background-color: #333; 
+    transition: transform 0.3s ease, opacity 0.3s ease; 
+  }
+  
+  .rotate-top {
+    transform: rotate(45deg) translate(5px, 6px); 
+  }
+  
+  .hide-middle {
+    opacity: 0; 
+  }
+  
+  .rotate-bottom {
+    transform: rotate(-45deg) translate(5px, -6px); 
+  }

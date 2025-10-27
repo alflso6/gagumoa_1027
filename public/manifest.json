@@ -1,0 +1,25 @@
+{
+  "short_name": "GaguMoa",
+  "name": "가구모아 - 다양한 가구를 한곳에서 비교하고 구매하는 웹사이트",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "gagumoa.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "gagumoa-large.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
